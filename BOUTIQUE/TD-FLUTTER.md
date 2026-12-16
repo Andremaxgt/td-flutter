@@ -1,9 +1,9 @@
 # TD Flutter : API REST et gestion d’état
 
-- **Nom et prénoms :KOUADIO ETTIEN YOHAN HARIEL NATHAN
-- **Filière : MIAGE Licence 3
-- **Groupe :G3
-- **Lien GitHub : https://github.com/Andremaxgt/td-flutter
+- Nom et prénoms :KOUADIO ETTIEN YOHAN HARIEL NATHAN
+- Filière : MIAGE Licence 3
+- Groupe :G3
+- Lien GitHub : https://github.com/Andremaxgt/td-flutter
 
 
 ## Application
